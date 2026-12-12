@@ -88,8 +88,8 @@ watch(() => store.bps, (newBps) => editorGroup.value?.setBps(newBps))
 watch(() => store.volume, (newVolume) => player.setVolume(newVolume))
 
 onMounted(async () => {
-    const list = await fetch('resource/list.json').then(response => response.json())
-    settings.value = await fetch('resource/settings.json').then(response => response.json())
+    const list = await fetch('resource/list.json', { cache: 'no-cache' }).then(response => response.json())
+    settings.value = await fetch('resource/settings.json', { cache: 'no-cache' }).then(response => response.json())
     const folders: string[] = [...list['.'].dirs].sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
     samples.value = folders.map((folder) => ({ folder, label: `Sample ${folder.match(/\d+$/)![0]}` }))
     selectedSample.value = folders[0]
