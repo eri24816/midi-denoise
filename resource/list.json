@@ -1,0 +1,39 @@
+{
+  ".": {
+    "dirs": [
+      "Denoising test sample 7"
+    ],
+    "files": [
+      "settings.json"
+    ]
+  },
+  "Denoising test sample 7": {
+    "dirs": [
+      "corrupted",
+      "denoised",
+      "original"
+    ],
+    "files": []
+  },
+  "Denoising test sample 7/corrupted": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 7/denoised": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 7/original": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  }
+}

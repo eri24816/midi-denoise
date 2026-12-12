@@ -1,0 +1,20 @@
+{
+    "title": "Denoising rough piano takes",
+    "description": "Ping-Yi Chen. PAT 563 Music and AI project, Fall 2026",
+    "sections": [
+        {
+            "name": "Denoising test sample 7",
+            "order": 1,
+            "description": "A 4-bar sample from the test set, never seen in training. Pick the distortion strength in the tabs: every corruption strength is at the middle of its range or at its maximum, and the networks are told the same strengths.",
+            "groups": [
+                "original",
+                "corrupted",
+                "denoised"
+            ],
+            "items": [
+                "mid distortion",
+                "max distortion"
+            ]
+        }
+    ]
+}
