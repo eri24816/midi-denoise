@@ -1,10 +1,312 @@
 {
   ".": {
     "dirs": [
-      "Denoising test sample 7"
+      "Denoising test sample 1",
+      "Denoising test sample 10",
+      "Denoising test sample 11",
+      "Denoising test sample 12",
+      "Denoising test sample 13",
+      "Denoising test sample 2",
+      "Denoising test sample 3",
+      "Denoising test sample 4",
+      "Denoising test sample 5",
+      "Denoising test sample 6",
+      "Denoising test sample 7",
+      "Denoising test sample 8",
+      "Denoising test sample 9"
     ],
     "files": [
       "settings.json"
+    ]
+  },
+  "Denoising test sample 1": {
+    "dirs": [
+      "corrupted",
+      "denoised",
+      "original"
+    ],
+    "files": []
+  },
+  "Denoising test sample 1/corrupted": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 1/denoised": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 1/original": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 10": {
+    "dirs": [
+      "corrupted",
+      "denoised",
+      "original"
+    ],
+    "files": []
+  },
+  "Denoising test sample 10/corrupted": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 10/denoised": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 10/original": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 11": {
+    "dirs": [
+      "corrupted",
+      "denoised",
+      "original"
+    ],
+    "files": []
+  },
+  "Denoising test sample 11/corrupted": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 11/denoised": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 11/original": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 12": {
+    "dirs": [
+      "corrupted",
+      "denoised",
+      "original"
+    ],
+    "files": []
+  },
+  "Denoising test sample 12/corrupted": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 12/denoised": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 12/original": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 13": {
+    "dirs": [
+      "corrupted",
+      "denoised",
+      "original"
+    ],
+    "files": []
+  },
+  "Denoising test sample 13/corrupted": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 13/denoised": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 13/original": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 2": {
+    "dirs": [
+      "corrupted",
+      "denoised",
+      "original"
+    ],
+    "files": []
+  },
+  "Denoising test sample 2/corrupted": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 2/denoised": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 2/original": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 3": {
+    "dirs": [
+      "corrupted",
+      "denoised",
+      "original"
+    ],
+    "files": []
+  },
+  "Denoising test sample 3/corrupted": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 3/denoised": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 3/original": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 4": {
+    "dirs": [
+      "corrupted",
+      "denoised",
+      "original"
+    ],
+    "files": []
+  },
+  "Denoising test sample 4/corrupted": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 4/denoised": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 4/original": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 5": {
+    "dirs": [
+      "corrupted",
+      "denoised",
+      "original"
+    ],
+    "files": []
+  },
+  "Denoising test sample 5/corrupted": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 5/denoised": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 5/original": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 6": {
+    "dirs": [
+      "corrupted",
+      "denoised",
+      "original"
+    ],
+    "files": []
+  },
+  "Denoising test sample 6/corrupted": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 6/denoised": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 6/original": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
     ]
   },
   "Denoising test sample 7": {
@@ -30,6 +332,64 @@
     ]
   },
   "Denoising test sample 7/original": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 8": {
+    "dirs": [
+      "corrupted",
+      "denoised",
+      "original"
+    ],
+    "files": []
+  },
+  "Denoising test sample 8/corrupted": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 8/denoised": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 8/original": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 9": {
+    "dirs": [
+      "corrupted",
+      "denoised",
+      "original"
+    ],
+    "files": []
+  },
+  "Denoising test sample 9/corrupted": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 9/denoised": {
+    "dirs": [],
+    "files": [
+      "max distortion.mid",
+      "mid distortion.mid"
+    ]
+  },
+  "Denoising test sample 9/original": {
     "dirs": [],
     "files": [
       "max distortion.mid",
