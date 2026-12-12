@@ -36,16 +36,13 @@ function setBps(bps: number|null) {
 const editors = ref<InstanceType<typeof PianorollEditor>[]>([]);
 
 
-const loadMidiFile = async (name: string, file: string) => {
-
-    const editorIndex = props.names.indexOf(name);
-
-    try {
-        await editors.value[editorIndex].loadMidiFile(file);
-    } catch (e) {
-        console.error(`Failed to load MIDI file for ${name}:`, e);
-    }
-};
+// Load one file per row, then give all rows the same time scale.
+const loadMidiFiles = async (files: string[]) => {
+    const lengths = await Promise.all(files.map((file, index) => editors.value[index].loadMidiFile(file)))
+    if (lengths.includes(null)) return
+    const longest = Math.max(...(lengths as number[]))
+    editors.value.forEach((editor) => editor.fitBeats(longest))
+}
 
 const handleTransform = (transform: { scaleX: number, shiftX: number }, sourceIndex: number) => {
     if (sourceIndex === -1) return;
@@ -61,9 +58,9 @@ function focus() {
     editors.value[0]?.focus()
 }
 
-// Expose the loadMidiFile method to parent components
+// Expose the loadMidiFiles method to parent components
 defineExpose({
-    loadMidiFile,
+    loadMidiFiles,
     setBps,
     focus
 });
@@ -73,7 +70,7 @@ defineExpose({
 .editor-group {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 12px;
 }
 
 .editor-container {
@@ -90,7 +87,7 @@ defineExpose({
 }
 
 .editor {
-    height: 300px;
+    height: clamp(140px, 22vh, 280px);
     border-radius: 12px;
     overflow: hidden;
 }

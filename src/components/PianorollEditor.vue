@@ -68,6 +68,8 @@ let isDragging = false
 const focused = ref(false)
 let midiMarkers: {beat: number, text: string}[] = []
 let overrideBps: number | null = null
+let latestLoad = 0
+let resizeObserver: ResizeObserver | null = null
 
 const bps = (() => overrideBps ?? pianoroll.value.bps)
 
@@ -606,16 +608,19 @@ const saveMidi = (): void => {
     emit("save")
 }
 
-const loadMidiFile = async (fileName: string): Promise<void> => {
+// Resolves to the length of the file in beats, or null if a later load replaced this one.
+const loadMidiFile = async (fileName: string): Promise<number | null> => {
+    const load = ++latestLoad
     stop()
     cursorPosition = 0
-    shiftX = 10
     const response = await fetch(fileName)
+    if (load !== latestLoad) return null
     if (!response.ok) {
         clear()
         throw new Error(`Failed to fetch MIDI file: ${response.statusText}`)
     }
     const arrayBuffer = await response.arrayBuffer()
+    if (load !== latestLoad) return null
     pianoroll.value = new Pianoroll(arrayBuffer)
     midiMarkers = []
     const midi = new Midi(arrayBuffer);
@@ -627,7 +632,15 @@ const loadMidiFile = async (fileName: string): Promise<void> => {
     console.log(midiMarkers)
     
     render()
+    return pianoroll.value.duration
+}
 
+// Zoom so that `beats` beats fill the canvas, right of the play button.
+const fitBeats = (beats: number) => {
+    const margin = 100
+    scaleX = (pianorollCanvas.value!.clientWidth - margin - 20) / beats
+    shiftX = margin / scaleX
+    render(false)
 }
 
 const clear = (): void => {
@@ -657,6 +670,8 @@ onMounted(() => {
     }
     render()
     emit("transform", { scaleX, shiftX })
+    resizeObserver = new ResizeObserver(() => render(false))
+    resizeObserver.observe(editorDiv.value!)
 
     // Focus the editor when mounted
     // editorDiv.value?.focus()
@@ -668,6 +683,7 @@ onMounted(() => {
 
 onUnmounted(() => {
     stop()
+    resizeObserver?.disconnect()
 })
 
 watch(pianoroll, (newVal) => {
@@ -693,6 +709,7 @@ function focus() {
 //expose loadMidiFile to parent
 defineExpose({
     loadMidiFile,
+    fitBeats,
     transform,
     setBps,
     focus
