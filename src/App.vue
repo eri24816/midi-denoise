@@ -10,7 +10,7 @@
                     Three Transformer networks do it in stages: a time-warp network aligns the take to a beat grid, a lead-sheet network predicts chords and melody, and a generator writes the clean 4 bars. They were trained on synthetic corruption of about 80,000 piano performances.
                 </p>
                 <p>
-                    Below is one test sample, corrupted at a mid or at the maximum distortion (pick it in the tabs). The top row is the original music, the middle row is the corrupted take played with its real timing, and the bottom row is the denoised music.
+                    Below are 13 test samples, each corrupted at a mid and at the maximum distortion (pick it in the tabs). The top row is the original music, the middle row is the corrupted take played with its real timing, and the bottom row is the denoised music.
                 </p>
             </div>
         </div>
